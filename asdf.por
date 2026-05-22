@@ -16,7 +16,7 @@ programa
 	 menorL1 = b
 	 menorL2 = c}
 	 
-se(b>a e b>c){
+   se(b>a e b>c){
 	 MaiorL = b
 	 menorL1 = c
 	 menorL2 = a}
